@@ -1,7 +1,7 @@
 ---
 title: "SageMaker AI の機能は ML のライフサイクルの段階ごとに分かれ、データ準備の Data Wrangler や Ground Truth、学習の Training、デプロイの Endpoints、監視の Model Monitor や Clarify などがある"
 date: 2026-11-23
-tags: [aws, ai]
+tags: [aws, ai, ml]
 ---
 
 Amazon SageMaker AI は、機械学習のライフサイクル全体を AWS 上で扱うためのサービスで、MLOps の仕組みを組むのにも使える。機能は、ライフサイクルのどの段階を受け持つかで整理すると覚えやすい。
