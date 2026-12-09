@@ -68,7 +68,7 @@ D\Phi =
 \end{pmatrix}
 $$
 
-行列式は $\det D\Phi = r\cos^2\theta + r\sin^2\theta = r$ である。転置しても行列式は変わらないので、行と列のどちらに $r$, $\theta$ を並べても結果は同じになる。
+行列式は $\det D\Phi = r\cos^2\theta + r\sin^2\theta = r$ である。
 
 なお $\Phi$ は $r = 0$ や $\theta = 0, 2\pi$ のところで単射でないが、そこは面積 $0$ の集合なので積分には影響しない。
 
@@ -321,15 +321,15 @@ $$
 \begin{aligned}
 &-\frac{2}{\beta}\left(\sqrt{\alpha - \beta} - \sqrt{\alpha + \beta}\right) \\
 &\quad= -\frac{1}{rs}\left(\sqrt{(r - s)^2} - \sqrt{(r + s)^2}\right) \\
-&\quad= \frac{1}{rs}\bigl((r + s) - |r - s|\bigr).
+&\quad= \frac{1}{rs}\bigl(|r + s| - |r - s|\bigr).
 \end{aligned}
 $$
 
-これに $r^2$ を掛けて $r$ で積分すると、$r < s$ では $(r + s) - |r - s| = 2r$、$r > s$ では $2s$ なので
+これに $r^2$ を掛けて $r$ で積分すると、$r < s$ では $|r + s| - |r - s| = 2r$、$r > s$ では $2s$ なので
 
 $$
 \begin{aligned}
-&\frac{1}{s}\int_0^1 r\bigl((r + s) - |r - s|\bigr)\,dr \\
+&\frac{1}{s}\int_0^1 r\bigl(|r + s| - |r - s|\bigr)\,dr \\
 &\quad= \frac{1}{s}\left(\int_0^s 2r^2\,dr + \int_s^1 2sr\,dr\right) \\
 &\quad= \frac{1}{s}\left(\frac{2}{3}s^3 + s(1 - s^2)\right)
 = 1 - \frac{s^2}{3}.
